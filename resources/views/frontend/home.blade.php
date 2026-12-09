@@ -5,10 +5,13 @@
 @section('content')
 <!-- Hero Section -->
 <section class="relative bg-slate-900 text-white min-h-[580px] lg:min-h-[640px] flex items-center justify-center overflow-hidden">
+    
     <!-- Background Image -->
-    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80')"></div>
+    <div class="absolute inset-0 bg-cover bg-center"
+        style="background-image: url('{{ asset('wk.png') }}')"></div>
+
     <!-- Deep Blue Overlay matching screenshot -->
-    <div class="absolute inset-0 bg-gradient-to-r from-brand-900/90 via-brand-800/80 to-brand-900/85"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-900/60 via-brand-800/50 to-brand-900/85"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-12 w-full">
         <div class="max-w-2xl">

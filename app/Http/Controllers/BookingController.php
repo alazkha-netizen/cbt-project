@@ -67,7 +67,6 @@ class BookingController extends Controller
         $taxService = $subtotal * 0.10;
         $totalPayment = $subtotal + $taxService;
 
-        // Generate booking code: WH-YYYY-NNNN
         $year = date('Y');
         $randomNum = str_pad(rand(1000, 9999), 4, '0', STR_PAD_LEFT);
         $bookingCode = "WH-{$year}-{$randomNum}";
